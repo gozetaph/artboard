@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <title>Artboard Store Logo</title>
+  <g id="badge-background">
+    <circle cx="256" cy="256" r="256" fill="#000000"/>
+  </g>
+  <g id="outer-ring">
+    <circle cx="256" cy="256" r="227.75" stroke="#FFFFFF" stroke-width="14.32"/>
+  </g>
+  <g id="ab-monogram" fill="#FFFFFF" fill-rule="evenodd">
+    <path id="monogram-b" d="M 213.00 193.95 L 235.71 193.95 L 257.64 220.34 A 58.36 58.36 0 1 1 312.55 313.71 Z M 269.21 234.25 A 40.89 40.89 0 1 1 318.90 294.02 Z"/>
+    <path id="monogram-a" d="M 213.00 193.95 L 235.71 193.95 L 257.64 220.34 A 58.36 58.36 0 1 1 312.55 313.71 Z M 269.21 234.25 A 40.89 40.89 0 1 1 318.90 294.02 Z" transform="rotate(180 256 256)"/>
+  </g>
+</svg>
