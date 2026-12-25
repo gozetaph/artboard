@@ -93,6 +93,7 @@ export function IntroSealOverlay({ visible, onFinish }: IntroSealOverlayProps) {
         .to('.tagline-text', { opacity: 1, y: 0, duration: 0.38, ease: 'power2.out' }, 1.94)
         .to(root, { opacity: 0, duration: 0.52, ease: 'power2.inOut' }, 2.38);
 
+      tl.timeScale(0.72);
       tlRef.current = tl;
     }, overlayRef);
 
