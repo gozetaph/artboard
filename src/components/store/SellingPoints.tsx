@@ -21,9 +21,9 @@ export function SellingPoints() {
           <div className="c-selling-points__icon" aria-hidden="true">
             <ShieldCheck size={52} strokeWidth={1.15} />
           </div>
-          <h3 className="c-selling-points__title">Sealed Retail Boxes</h3>
+          <h3 className="c-selling-points__title">Factory Authenticated</h3>
           <p className="c-selling-points__copy">
-            Authentic factory-sealed IEM monitors, accessories, and warranty coverage
+            Genuine KZ Acoustics, FiiO, and AB Acoustic units with complete ear-tip sets and cables
           </p>
         </div>
 

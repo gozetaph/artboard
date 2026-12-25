@@ -7,7 +7,6 @@ interface NavbarProps {
   cartCount: number;
   onNavigateHome: () => void;
   onNavigateCollection: (category: ProductCategoryId | 'all') => void;
-  onReplayIntro: () => void;
   onOpenCart: () => void;
 }
 
@@ -21,7 +20,6 @@ export function Navbar({
   cartCount,
   onNavigateHome,
   onNavigateCollection,
-  onReplayIntro,
   onOpenCart,
 }: NavbarProps) {
   return (
@@ -63,15 +61,6 @@ export function Navbar({
       </nav>
 
       <div className="c-header__extras">
-        <button
-          type="button"
-          className="c-header__utility"
-          onClick={onReplayIntro}
-          title="Replay Classic Seal Splash Animation"
-        >
-          SPLASH
-        </button>
-
         <button
           type="button"
           className="c-header__cartBtn"

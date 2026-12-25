@@ -10,7 +10,7 @@ interface NewAdditionsCarouselProps {
 
 /**
  * Exact replica of Norda's `.c-uiFeatured` horizontal product carousel, adapted
- * for Artboard Store's "New additions" with circle scroll controls.
+ * for Artboard Store's "Newly added" with circle scroll controls.
  */
 export function NewAdditionsCarousel({
   products,
@@ -28,7 +28,7 @@ export function NewAdditionsCarousel({
   return (
     <section id="new-additions" className="c-uiFeatured">
       <div className="c-uiFeatured__infos">
-        <h2 className="o-title-l">New additions</h2>
+        <h2 className="o-title-l">Newly added</h2>
       </div>
 
       <div className="c-uiFeatured__swiper">
@@ -36,7 +36,7 @@ export function NewAdditionsCarousel({
           type="button"
           className="c-uiFeatured__btn c-uiFeatured__btn--prev"
           onClick={() => scrollTrack(-1)}
-          aria-label="Scroll New additions left"
+          aria-label="Scroll Newly added left"
         >
           <ArrowLeft size={16} strokeWidth={2} />
         </button>
@@ -53,7 +53,7 @@ export function NewAdditionsCarousel({
           type="button"
           className="c-uiFeatured__btn c-uiFeatured__btn--next"
           onClick={() => scrollTrack(1)}
-          aria-label="Scroll New additions right"
+          aria-label="Scroll Newly added right"
         >
           <ArrowRight size={16} strokeWidth={2} />
         </button>

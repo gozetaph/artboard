@@ -70,7 +70,7 @@ export const STORE_CATEGORIES: StoreCategoryCard[] = [
 export const STORE_PRODUCTS: StoreProduct[] = [
   {
     id: 'kz-as16-pro',
-    name: 'KZ AS16 PRO',
+    name: 'KZ AS16 Pro',
     series: '8 BA Flagship',
     modelGroup: 'kz',
     category: 'iems',
@@ -79,10 +79,9 @@ export const STORE_PRODUCTS: StoreProduct[] = [
     priceIqd: 80000,
     isNewAddition: true,
     image: '/products/dark/kz-as16-pro.png',
-    hoverImage: '/products/boxes/kz-as16-pro_box.jpg',
-    cabledImage: '/products/iems_cabled_alt/kz-as16-pro_cyan_cabled.jpg',
+    hoverImage: '/products/iems/kz-as16-pro_closeup.jpg',
     description:
-      '8 Balanced Armature drivers per side (16 BA total) with 3-channel acoustic conduit, electronic frequency division, and detachable silver-plated 0.75mm C-Pin cable in sealed matte-black KZ packaging.',
+      '8 Balanced Armature drivers per side (16 BA total) with 3-channel acoustic conduit, electronic frequency division, and detachable silver-plated 0.75mm C-Pin cable in CNC alloy-accented shells.',
     specs: [
       { label: 'Drivers', value: '8 BA / Side' },
       { label: 'Impedance', value: '18 Ω' },
@@ -119,10 +118,9 @@ export const STORE_PRODUCTS: StoreProduct[] = [
     priceIqd: 145000,
     isNewAddition: true,
     image: '/products/dark/fiio-fh3.png',
-    hoverImage: '/products/boxes/fiio-fh3_box.jpg',
-    cabledImage: '/products/iems_cabled_alt/fiio-fh3_titanium_cabled.jpg',
+    hoverImage: '/products/iems_cabled_alt/fiio-fh3_titanium_cabled.jpg',
     description:
-      'CNC aerospace aluminum-magnesium shells housing a 10mm beryllium-plated dynamic driver paired with dual Knowles balanced armatures, S.TURBO acoustic piping, and retail hard case bundle.',
+      'CNC aerospace aluminum-magnesium shells housing a 10mm beryllium-plated dynamic driver paired with dual Knowles balanced armatures, S.TURBO acoustic piping, and high-purity LC-3.5B silver-plated cable.',
     specs: [
       { label: 'Drivers', value: '1 DD + 2 Knowles BA' },
       { label: 'Impedance', value: '24 Ω' },
@@ -151,8 +149,7 @@ export const STORE_PRODUCTS: StoreProduct[] = [
     priceIqd: 30000,
     isNewAddition: true,
     image: '/products/dark/kz-dfi.png',
-    hoverImage: '/products/boxes/kz-dfi_box_front.jpg',
-    cabledImage: '/products/iems_cabled_alt/kz-dfi_silver_cabled.jpg',
+    hoverImage: '/products/iems_cabled_alt/kz-dfi_silver_cabled.jpg',
     description:
       'Mirror-polished metal faceplate housing a 10mm dual-magnet dual-cavity dynamic driver engineered for smooth natural midrange and tight sub-bass.',
     specs: [
@@ -191,8 +188,7 @@ export const STORE_PRODUCTS: StoreProduct[] = [
     priceIqd: 30000,
     isNewAddition: true,
     image: '/products/dark/kz-zvx.png',
-    hoverImage: '/products/boxes/kz-zvx_box.jpg',
-    cabledImage: '/products/iems_cabled_alt/kz-zvx_black_cabled.jpg',
+    hoverImage: '/products/iems_cabled_alt/kz-zvx_black_cabled.jpg',
     description:
       'Full die-cast metal shell with a 4.8-micron ultra-thin diaphragm dynamic driver (25 Ω, 109 dB), 0.75mm C-Pin connectors, and OFC tangle-resistant flat cable.',
     specs: [
@@ -221,18 +217,16 @@ export const STORE_PRODUCTS: StoreProduct[] = [
     categoryLabel: 'In-Ear Monitors',
     colorway: 'Improved Bass · Black',
     priceIqd: 35000,
-    badge: 'NEW',
     isNewAddition: true,
     image: '/products/dark/kz-castor.png',
-    hoverImage: '/products/boxes/kz-castor_box.jpg',
-    cabledImage: '/products/iems_cabled_alt/kz-castor_black_cabled.jpg',
+    hoverImage: '/products/iems_cabled_alt/kz-castor_black_cabled.jpg',
     description:
       'Stacked 10mm + 8mm dual dynamic drivers with 4 integrated acoustic tuning switches and pin tool for hardware sub-bass and Harman curve adjustment.',
     specs: [
       { label: 'Drivers', value: '10mm + 8mm DD' },
       { label: 'Tuning', value: '4 Switches' },
       { label: 'Sensitivity', value: '103–105 dB' },
-      { label: 'Box Tool', value: 'Tuning Pin Incl.' },
+      { label: 'Tool', value: 'Tuning Pin Incl.' },
     ],
     variants: [
       {
@@ -254,11 +248,9 @@ export const STORE_PRODUCTS: StoreProduct[] = [
     categoryLabel: 'In-Ear Monitors',
     colorway: 'Matte Black · Alloy',
     priceIqd: 65000,
-    badge: '1DD + 4BA',
     isNewAddition: false,
     image: '/products/dark/kz-zs10-pro-x.png',
-    hoverImage: '/products/boxes/kz-zs10-pro-x_box.jpg',
-    cabledImage: '/products/iems_cabled_alt/kz-zs10-pro-x_black_cabled.jpg',
+    hoverImage: '/products/iems_cabled_alt/kz-zs10-pro-x_black_cabled.jpg',
     description:
       'Upgraded 10mm dynamic driver paired with 4 black-and-gold custom balanced armatures behind a laser-etched matte zinc alloy faceplate.',
     specs: [
@@ -297,8 +289,7 @@ export const STORE_PRODUCTS: StoreProduct[] = [
     priceIqd: 18000,
     isNewAddition: false,
     image: '/products/dark/kz-edx-pro.png',
-    hoverImage: '/products/boxes/kz-edx-pro_box.jpg',
-    cabledImage: '/products/iems_cabled_alt/kz-edx-pro_black-gold_cabled.jpg',
+    hoverImage: '/products/iems_cabled_alt/kz-edx-pro_black-gold_cabled.jpg',
     description:
       'Smoked translucent resin housing featuring a 10mm dual-magnetic composite dynamic driver (24 Ω, 112 dB) tuned for effortless everyday smartphone and PC monitoring.',
     specs: [
@@ -320,14 +311,13 @@ export const STORE_PRODUCTS: StoreProduct[] = [
   },
   {
     id: 'ab-earpads-sony-pulse-3d',
-    name: 'AB Cooling Gel Pads',
-    series: 'Sony Pulse 3D Fit',
+    name: 'Sony Pulse 3D',
+    series: 'AB Cooling Gel Pads',
     modelGroup: 'earpads',
     category: 'ear-pads',
     categoryLabel: 'Cooling-Gel Ear Pads',
-    colorway: 'Ice-Silk · Memory Foam',
+    colorway: 'AB Cooling Gel · Ice-Silk',
     priceIqd: 22000,
-    badge: 'COOLING GEL',
     isNewAddition: true,
     image: '/products/dark/sony-pulse-3d.png',
     hoverImage: '/products/earpads/sony-pulse-3d_cutaway.jpg',
@@ -352,14 +342,13 @@ export const STORE_PRODUCTS: StoreProduct[] = [
   },
   {
     id: 'ab-earpads-momentum-4',
-    name: 'AB Cooling Gel Pads',
-    series: 'Sennheiser Momentum 4',
+    name: 'Sennheiser Momentum 4',
+    series: 'AB Cooling Gel Pads',
     modelGroup: 'earpads',
     category: 'ear-pads',
     categoryLabel: 'Cooling-Gel Ear Pads',
-    colorway: 'Ice-Silk · Acoustic Seal',
+    colorway: 'AB Cooling Gel · Acoustic Seal',
     priceIqd: 25000,
-    badge: 'COOLING GEL',
     isNewAddition: true,
     image: '/products/dark/sennheiser-momentum-4.png',
     hoverImage: '/products/earpads/sennheiser-momentum-4_cutaway.jpg',
@@ -384,14 +373,13 @@ export const STORE_PRODUCTS: StoreProduct[] = [
   },
   {
     id: 'ab-earpads-astro-a50',
-    name: 'AB Cooling Gel Pads',
-    series: 'Astro A50 Gen 3 / 4 / X',
+    name: 'Astro A50 Gen 3 / 4 / X',
+    series: 'AB Cooling Gel Pads',
     modelGroup: 'earpads',
     category: 'ear-pads',
     categoryLabel: 'Cooling-Gel Ear Pads',
-    colorway: 'Magnetic · Ice-Silk',
+    colorway: 'AB Cooling Gel · Magnetic',
     priceIqd: 25000,
-    badge: 'COOLING GEL',
     isNewAddition: false,
     image: '/products/dark/astro-a50.png',
     hoverImage: '/products/earpads/astro-a50_cutaway.jpg',
@@ -416,14 +404,13 @@ export const STORE_PRODUCTS: StoreProduct[] = [
   },
   {
     id: 'ab-earpads-beyerdynamic-dt',
-    name: 'AB Cooling Gel Pads',
-    series: 'Beyerdynamic DT Series',
+    name: 'DT 770 / 880 / 990 Pro',
+    series: 'AB Cooling Gel Pads',
     modelGroup: 'earpads',
     category: 'ear-pads',
     categoryLabel: 'Cooling-Gel Ear Pads',
-    colorway: 'DT 770 / 880 / 990 Pro',
+    colorway: 'AB Cooling Gel · Beyerdynamic',
     priceIqd: 20000,
-    badge: 'COOLING GEL',
     isNewAddition: false,
     image: '/products/dark/beyerdynamic-dt.png',
     hoverImage: '/products/earpads/beyerdynamic-dt_cutaway.jpg',
@@ -455,7 +442,6 @@ export const STORE_PRODUCTS: StoreProduct[] = [
     categoryLabel: 'Cables & Audio Gear',
     colorway: 'Anodized Gunmetal',
     priceIqd: 25000,
-    badge: 'HI-RES DAC',
     isNewAddition: false,
     image: '/products/dark/kz-am01-dac.png',
     hoverImage: '/products/gear/kz-am01-dac_detail.jpg',

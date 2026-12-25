@@ -1035,18 +1035,20 @@ input {
 @media (max-width: 767px) {
   .c-uiFeaturedCategories {
     margin: 72px 0;
-    padding-right: 0;
+    padding: 0;
   }
 
   .c-uiFeaturedCategories__header {
-    padding-right: var(--gutter);
+    padding: 0 var(--gutter);
     flex-wrap: wrap;
   }
 
   .c-uiFeaturedCategories__grid {
     display: flex;
     overflow-x: auto;
-    padding-right: var(--gutter);
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    padding: 0 var(--gutter);
     gap: var(--gap);
     scrollbar-width: none;
   }
@@ -1057,6 +1059,9 @@ input {
 
   .o-collectionCard {
     flex: 0 0 74%;
+    min-width: 0;
+    scroll-snap-align: start;
+    aspect-ratio: 472 / 568;
   }
 }
 
@@ -1410,7 +1415,7 @@ input {
 .c-footer__wrapper {
   margin-top: clamp(72px, 10vw, 150px);
   display: grid;
-  grid-template-columns: 41vw 16.6vw;
+  grid-template-columns: minmax(0, 620px);
   column-gap: 8.3vw;
   row-gap: 48px;
 }

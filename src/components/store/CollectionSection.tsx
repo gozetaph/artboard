@@ -33,12 +33,12 @@ const HEADER_COPY: Record<ProductCategoryId | 'all', { title: string; subtitle: 
   all: {
     title: 'All Products',
     subtitle:
-      'Uniformly photographed in-ear monitors, cooling-gel earpads, and modular audio essentials stocked in sealed retail boxes.',
+      'Uniformly photographed in-ear monitors, cooling-gel earpads, and modular audio essentials for studio and daily listening.',
   },
   iems: {
     title: 'In-Ear Monitors',
     subtitle:
-      'Balanced armature flagship monitors, beryllium hybrids, and die-cast dynamic IEMs with original retail packaging.',
+      'Balanced armature flagship monitors, beryllium hybrids, and die-cast dynamic IEMs with detachable cables.',
   },
   'ear-pads': {
     title: 'Cooling-Gel Ear Pads',

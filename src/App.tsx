@@ -218,7 +218,6 @@ export function App() {
           cartCount={totalCartCount}
           onNavigateHome={navigateHome}
           onNavigateCollection={navigateCollection}
-          onReplayIntro={() => setShowIntro(true)}
           onOpenCart={() => setCartOpen(true)}
         />
 
@@ -261,12 +260,7 @@ export function App() {
           )}
         </main>
 
-        <Footer
-          onReplayIntro={() => setShowIntro(true)}
-          onOpenIems={() => navigateCollection('iems')}
-          onOpenEarPads={() => navigateCollection('ear-pads')}
-          onOpenAll={() => navigateCollection('all')}
-        />
+        <Footer />
       </div>
 
       <FilterSortDrawer

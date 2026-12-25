@@ -1,23 +1,11 @@
 import { useState, type FormEvent } from 'react';
 import { Globe, MessageCircle, Play } from 'lucide-react';
 
-interface FooterProps {
-  onReplayIntro: () => void;
-  onOpenIems: () => void;
-  onOpenEarPads: () => void;
-  onOpenAll: () => void;
-}
-
 /**
  * Exact replica of Norda's `.c-footer` black architectural footer with giant `.o-title-xl`
  * display headline, dual stacked top-right imagery, hairline dividers, newsletter, and links.
  */
-export function Footer({
-  onReplayIntro,
-  onOpenIems,
-  onOpenEarPads,
-  onOpenAll,
-}: FooterProps) {
+export function Footer() {
   const [email, setEmail] = useState('');
   const [agreed, setAgreed] = useState(true);
   const [subscribed, setSubscribed] = useState(false);
@@ -40,13 +28,13 @@ export function Footer({
 
           <div className="c-footer__images" aria-hidden="true">
             <img
-              src="/products/boxes/kz-edx-pro_box.jpg"
+              src="/products/iems/kz-as16-pro_closeup.jpg"
               alt=""
               loading="lazy"
               className="c-footer__img"
             />
             <img
-              src="/products/boxes/kz-as16-pro_box.jpg"
+              src="/products/gear/kz-am01-dac_detail.jpg"
               alt=""
               loading="lazy"
               className="c-footer__img"
@@ -137,33 +125,9 @@ export function Footer({
               </button>
             </form>
           </div>
-
-          <div className="c-footer__block c-footer__links">
-            <button type="button" onClick={onOpenIems}>
-              KZ &amp; Hi-Fi IEMs
-            </button>
-            <button type="button" onClick={onOpenEarPads}>
-              Cooling-Gel Ear Pads
-            </button>
-            <button type="button" onClick={onOpenAll}>
-              Full Collection
-            </button>
-            <a
-              href="https://www.instagram.com/artboard_store/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Order via Instagram
-            </a>
-            <button type="button" onClick={onReplayIntro}>
-              Replay Splash Intro
-            </button>
-          </div>
         </div>
 
         <div className="c-footer__bottom">
-          <div className="c-footer__region">Iraq | IQD</div>
-
           <div className="c-footer__legal">
             <span>Warranty</span>
             <span>Return Policy</span>

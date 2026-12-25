@@ -13,7 +13,9 @@ interface ProductCardProps {
 export function ProductCard({ product, onQuickView }: ProductCardProps) {
   const isSpecGraphic =
     product.hoverImage.includes('_cutaway') ||
-    product.hoverImage.includes('_detail.jpg');
+    product.hoverImage.includes('_detail.jpg') ||
+    product.hoverImage.includes('/iems_cabled_alt/') ||
+    product.hoverImage.includes('_closeup.jpg');
   const isDarkPhotoHover = product.hoverImage.includes('am01-dac_detail');
 
   return (
@@ -40,12 +42,6 @@ export function ProductCard({ product, onQuickView }: ProductCardProps) {
               isSpecGraphic && !isDarkPhotoHover ? 'o-productItem__img--specContain' : ''
             }`}
           />
-
-          {product.badge && (
-            <div className="o-productItem__aside">
-              <span className="o-tag">{product.badge}</span>
-            </div>
-          )}
         </div>
 
         <div className="o-productItem__infos">

@@ -33,11 +33,17 @@ export function QuickViewModal({
     if (!product) return [];
     const hoverIsCutaway =
       product.hoverImage.includes('_cutaway') ||
+      product.hoverImage.includes('/iems_cabled_alt/') ||
+      product.hoverImage.includes('_closeup.jpg') ||
       (product.hoverImage.includes('_detail.jpg') && !product.hoverImage.includes('am01-dac_detail'));
     const items = [
       { label: 'Product', src: product.image, mode: 'cutout' as const },
       {
-        label: product.hoverImage.includes('/boxes/') ? 'Retail Box' : 'Detail / Specs',
+        label: product.hoverImage.includes('/iems_cabled_alt/')
+          ? 'Cabled View'
+          : product.hoverImage.includes('_closeup.jpg')
+            ? 'Close-up'
+            : 'Detail / Specs',
         src: product.hoverImage,
         mode: (hoverIsCutaway ? 'specWhite' : 'full') as 'specWhite' | 'full',
       },
@@ -112,9 +118,6 @@ export function QuickViewModal({
                     : 'c-quickView__img--full'
               }`}
             />
-            {product.badge && (
-              <span className="o-tag c-quickView__tag">{product.badge}</span>
-            )}
           </div>
 
           <div className="c-quickView__thumbs">
